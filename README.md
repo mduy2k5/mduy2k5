@@ -3,7 +3,7 @@
 
 # Hi, I'm Duy Mai 👋
 
-**Data Analyst · Data Engineer · Business Analyst**
+**Data Analyst · Data Engineer**
 
 *Transforming raw data into actionable insights — one pipeline at a time.*
 
@@ -14,8 +14,8 @@
 
 ## About Me
 
-- **Role:** Data Analyst · Data Engineer · Business Analyst
-- **Focus:** ETL Pipelines · Data Modeling · Business Intelligence
+- **Role:** Data Analyst · Data Engineer
+- **Focus:** ETL Pipelines · Data Modeling
 - **Based in:** Ho Chi Minh City, Vietnam 🇻🇳
 
 ## Tech Stack
